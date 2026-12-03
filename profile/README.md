@@ -1,6 +1,6 @@
 # Alien Space
 
-Tools for developers, stories for the curious. An independent business from Indonesia.
+Where ideas land as products. An independent business from Indonesia.
 
 Website: [alienspace.dev](https://alienspace.dev) · Email: halo@alienspace.dev
 
